@@ -1,0 +1,194 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+local Window = Rayfield:CreateWindow({
+   Name = "Merge for SPEED!",
+   Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+   LoadingTitle = "Loading...",
+   LoadingSubtitle = "Made by WINxHUB",
+   ShowText = "Rayfield", -- for mobile users to unhide rayfield, change if you'd like
+   Theme = "Ocean", -- Check https://docs.sirius.menu/rayfield/configuration/themes
+
+   ToggleUIKeybind = "K", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false, -- Prevents Rayfield from warning when the script has a version mismatch with the interface
+
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil, -- Create a custom folder for your hub/game
+      FileName = "Big Hub"
+   },
+
+   Discord = {
+      Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
+      Invite = "noinvitelink", -- The Discord invite code, do not include discord.gg/. E.g. discord.gg/ ABCD would be ABCD
+      RememberJoins = true -- Set this to false to make them join the discord every time they load it up
+   },
+
+   KeySystem = true, -- Set this to true to use our key system
+   KeySettings = {
+      Title = "WinXHUB",
+      Subtitle = "Key System",
+      Note = "Go to get keyyy", -- Use this to tell the user how to get a key
+      FileName = "Key", -- It is recommended to use something unique as other scripts using Rayfield may overwrite your key file
+      SaveKey = false, -- The user's key will be saved, but if you change the key, they will be unable to use your script
+      GrabKeyFromSite = false, -- If this is true, set Key below to the RAW site you would like Rayfield to get the key from
+      Key = {"MergeforSPEEDWinxHUB"} -- List of keys that will be accepted by the system, can be RAW file links (pastebin, github etc) or simple strings ("hello","key22")
+   }
+})
+Rayfield:Notify({
+   Title = "WinX HUB",
+   Content = "enjoy",
+   Duration = 2.5,
+   Image = 4483362458,
+})
+local homeTab = Window:CreateTab("Home", nil) -- Title, Image
+local miscTab = Window:CreateTab("MIsc", nil) -- Title, Image
+local setTab = Window:CreateTab("setting", nil) -- Title, Image
+local Button = homeTab:CreateButton({
+   Name = "inf money OP!",
+   Callback = function()
+            local args = {
+    "Cash",
+    9999999999999999999999999999999999999999999999999999
+}
+game:GetService("ReplicatedStorage").Remotes.AddValueEvent:FireServer(unpack(args))
+   
+   end,
+})
+local Button = homeTab:CreateButton({
+   Name = "inf Gem OP!",
+   Callback = function()
+   local args = {
+    99999999999999999999999999999999999999999999999999999999999
+}
+game:GetService("ReplicatedStorage").Remotes.GemEvent:FireServer(unpack(args))
+   end,
+})
+local Button = miscTab:CreateButton({
+   Name = "Get Pet Free",
+   Callback = function()
+   local args = {
+    4
+}
+game:GetService("ReplicatedStorage").Remotes.SpinWheelPrizeEvent:FireServer(unpack(args))
+   end,
+})
+local Button = miscTab:CreateButton({
+   Name = "Cash multiplier inf",
+   Callback = function()
+   local args = {
+    "CashMultiplier",
+    9999999999999999999999999999999999999999999999999999
+}
+game:GetService("ReplicatedStorage").Remotes.MultiplierEvent:FireServer(unpack(args))
+   end,
+})
+local Button = miscTab:CreateButton({
+   Name = "Pet Multiplier must first unlock",
+   Callback = function()
+   local args = {
+    "CashMultiplier",
+    9999999999999999999999999999999999999999999999999999
+}
+game:GetService("ReplicatedStorage").Remotes.MultiplierEvent:FireServer(unpack(args))
+   end,
+})
+local Button = homeTab:CreateButton({
+   Name = "x2 Spawn Rate must first unlock",
+   Callback = function()
+  local args = {
+    "Potion2",
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.BuyPotionEvent:FireServer(unpack(args))
+   end,
+})
+local Button = homeTab:CreateButton({
+   Name = "x2 Spawn Vehicles🚗 must first unlock",
+   Callback = function()
+   local args = {
+    "Potion3",
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.BuyPotionEvent:FireServer(unpack(args))
+   end,
+})
+local Button = homeTab:CreateButton({
+   Name = "x2 Cash💰 must first unlock",
+   Callback = function()
+   local args = {
+    "Potion1",
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.BuyPotionEvent:FireServer(unpack(args))
+   end,
+})
+local Button = miscTab:CreateButton({
+   Name = "Rebirhts Free",
+   Callback = function()
+            local args = {
+    1,
+    0,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.RebirthConfirmEvent:FireServer(unpack(args))
+            
+   
+   end,
+})
+local Button = homeTab:CreateButton({
+   Name = "inf spin OP",
+   Callback = function()
+   local args = {
+    "Spins",
+    9999999999999999
+}
+game:GetService("ReplicatedStorage").Remotes.AddRewardEvent:FireServer(unpack(args))
+   end,
+})
+    local Button = miscTab:CreateButton({
+   Name = "Unlock Car Free",
+   Callback = function()
+   local args = {
+    "SpawnTierLevel",
+    100,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+   end,
+})
+local Button = miscTab:CreateButton({
+   Name = "Upgrade Max",
+   Callback = function()
+  local args = {
+    "LuckyMergeLevel",
+    27,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+            local args = {
+    "AutoMergeLevel",
+    20,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+            local args = {
+    "CashRateLevel",
+    25,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+            local args = {
+    "MaxBlocksLevel",
+    21,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+            local args = {
+    "SpawnRateLevel",
+    30,
+    0
+}
+game:GetService("ReplicatedStorage").Remotes.UpgradeEvent:FireServer(unpack(args))
+   end,
+})
